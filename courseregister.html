@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3><a href="./index.html">Back to Home</a></h3>
+    <h3><a href="./profile.html">Back to Profile</a></h3>
+     <center><h1><mark>Course Registration Form</mark></h1></center>
+    <form action = "./success.html">
+
+        <label>Email :</label>
+        <input type="email" autofocus required  placeholder = " enter Your Email Address">
+        <br>
+        <br>
+        <label>Password :</label>
+        <input type="password" autofocus required  placeholder = " enter Your Password">
+        <br>
+        <br>
+        <label>First Name : </label>
+        <input type="text" autofocus required placeholder="Enter you first name">
+        <br>
+        <br>
+        <label>Last Name : </label>
+        <input type="text" autofocus required placeholder="Enter you last name">
+        <br>
+        <br>
+        <label>Gender : </label><br><br>
+        <input type="radio" id = "male" name = "gender"><label for="male">Male </label><br>
+        <input type="radio" id = "female" name = "gender"><label for="female">Female</label>
+        <br>
+        <br>
+        <label>Qualification : </label>
+        <input type = "text" autofocus required placeholder="Enter Your Highest Qualification">
+        <br>
+        <br>
+        <label>Courses Available to Enroll</label>
+        <select>
+            <option value="">Java Full Stack Development</option>
+            <option value="">Python Full Stack Development</option>
+            <option value="">Mean</option>
+            <option value="">Mern</option>
+        </select>
+        <br>
+        <br>
+        <label>Phone Number</label>
+        <input type="text" autofocus required maxlength="10" minlength="10" placeholder = " enter Your Phone Number">
+        <br>
+        <br>
+        <label>Address</label>
+        <textarea name="address" id="" rows = 3></textarea>
+        <br>
+        <br>
+        <label>Course Enrollment date : </label>
+        <input type="date">
+        <br>
+        <br>
+        <input type="submit" value="Register">
+    </form>
+    
+</body>
+</html>
